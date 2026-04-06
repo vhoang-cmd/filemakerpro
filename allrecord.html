@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>請求書履歴一覧</title> 
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- main header -->
+    <header class="top-header"> 
+        <div class="container-header"></div>
+        <div class="logo">
+            <img src="vision.png" alt="logo"/>
+        </div> 
+        <nav>
+            <ul>
+              <li><a href="#">ホーム</a></li>
+              <li><a href="#">FM開発</a></li>
+              <li><a href="#">WEB開発</a></li>
+              <li><a href="#">RPA開発</a></li>
+              <li><a href="#"></a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main class="history-page">
+        <div class="history-content">
+            <div class="history-header">
+                <h2>請求書履歴一覧</h2>
+                <div class="history-header-actions">
+                    <button type="button" class="btn btn-secondary" onclick="location.href='index.html'">
+                        見積書作成へ戻る
+                    </button>
+                </div>
+            </div>
+
+            <div class="history-summary">
+                <div class="summary-card">
+                    <h3>集計</h3>
+                    <div class="summary-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">請求書件数:</span>
+                            <span class="stat-value" id="totalInvoicesCount">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">商品小計:</span>
+                            <span class="stat-value" id="totalInvoicesSubtotal">0 VND</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">値引き合計:</span>
+                            <span class="stat-value" id="totalInvoicesDiscount">0 VND</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">消費税合計:</span>
+                            <span class="stat-value" id="totalInvoicesTax">0 VND</span>
+                        </div>
+                        <div class="stat-item total-stat">
+                            <span class="stat-label">合計金額:</span>
+                            <span class="stat-value" id="totalInvoicesAmount">0 VND</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="history-filters">
+                <input type="text" id="searchInvoiceInput" placeholder="請求書番号・顧客名で検索..." class="search-input">
+                <input type="date" id="filterDateFrom" class="date-filter">
+                <input type="date" id="filterDateTo" class="date-filter">
+                <button type="button" id="clearFiltersBtn" class="btn btn-warning">フィルターをクリア</button>
+            </div>
+
+            <div class="history-table-container">
+                <table id="historyTable">
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>請求書番号</th>
+                            <th>発行日</th>
+                            <th>顧客名</th>
+                            <th>電話番号</th>
+                            <th>商品数</th>
+                            <th>合計金額</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyTableBody">
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="noInvoicesMessage" class="no-invoices hidden">
+                <p>保存された請求書はまだありません。</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Công ty ABC</h3>
+                <p>Chuyên phát triển phần mềm và giải pháp web.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Liên hệ</h3>
+                <p>Email: contact@abc.com</p>
+                <p>Điện thoại: 0123 456 789</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Theo dõi</h3>
+                <a href="#">Facebook</a> |
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 ABC Company
+        </div>
+    </footer>
+
+    <script src="allrecord.js"></script>
+</body>
+</html>

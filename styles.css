@@ -1,0 +1,1159 @@
+:root {
+    --color-black: rgb(0, 0, 0);
+    --color-blue-50: rgb(255, 255, 255);
+}
+
+.top-header {
+    width: 100%;
+    background-color: #54c2dd;
+    display: flex;
+    justify-content:left;
+    align-items: center   ;
+    padding: 0px 60px;
+    gap: 240px;
+    box-shadow: 0 5px 15px rgba(133, 40, 40, 0.5);
+}
+
+
+body {
+    font-family: 'Arial', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+    min-height: 100vh;
+    padding: 0;
+    color: #926363;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Helvetica", sans-serif;
+    background: #f7f7f7;
+}
+
+
+/* ------------------------------ */
+/* HEADER CHÍNH */
+/* ------------------------------ */
+.header {
+    background-color: #d89a9a;
+    padding: 10px 20px;
+  }
+  
+  /* Container chứa logo và nav ngang hàng */
+  .container-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+  }
+  
+  /* Logo */
+  .logo img {
+    height: 60px;
+    width: 150px;
+    padding: 10px; /* bạn chỉnh tùy ý */
+  }
+  
+  /* Nav ngang hàng */
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 60px;
+  }
+  
+  /* Link menu */
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: block;
+    transition: background-color 0.3s ease;
+  }
+  
+  nav ul li a:hover {
+    background-color: #555;
+    border-radius: 4px;
+  }
+  .form-control {
+  height: 40px;
+  padding: 0 12px;
+  font-size: 14px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  outline: none;
+  background-color: #fff;
+  box-sizing: border-box;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  input::-webkit-calendar-picker-indicator {
+    display: none !important;
+  }
+  
+}
+  
+  main {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+
+.menu {
+    display: flex;
+    gap: 50px;
+    margin-left: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    opacity: 0.7;
+}
+
+
+/* ------------------------------ */
+/* TOOLBAR */
+/* ------------------------------ */
+.toolbar {
+    background: #2ecc71;
+    width: 90%;
+    margin: 30px auto 0;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: auto;
+}
+
+/* Icon nhóm trái */
+.tool-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.tool-icons i {
+    cursor: pointer;
+}
+
+.tool-icons i:hover {
+    opacity: 0.6;
+}
+
+/* Ô tìm kiếm */
+.search-box {
+    flex-grow: 1;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: 2px solid #1c9c54;
+    outline: none;
+}
+
+/* Nút refresh */
+.refresh-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.refresh-btn:hover {
+    opacity: 0.7;
+}
+
+
+/* ------------------------------ */
+/* HỘP NỘI DUNG */
+/* ------------------------------ */
+.content-box {
+    width: 100%;
+    margin:0% auto;
+    background: white;
+    border-radius: 12px;
+    padding: 0px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+
+.invoice-form {
+    background: white;
+    border-radius: 15px;
+    padding: 20px
+    margin-bottom: px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+   
+}
+
+.form-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #35b84b;
+}
+.form-section2 {
+    margin-bottom: 20px;
+    padding-bottom: 40px;
+   
+    border-bottom: 2px solid #35b84b;
+}
+
+
+.form-section:last-of-type {
+    border-bottom: none;
+}
+
+.form-section h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+    font-size: 3.0em;
+    text-align: center;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input {
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+    
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* 開発区分 用データリスト枠 */
+.kubun-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.kubun-selected-box {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px dashed #667eea;
+    background: #f7f9ff;
+    font-size: 13px;
+}
+
+.kubun-selected-label {
+    color: #555;
+}
+
+.kubun-selected-value {
+    font-weight: 600;
+    color: #333;
+    flex: 1;
+}
+
+.kubun-clear-btn {
+    border: none;
+    background: transparent;
+    color: #e53e3e;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 0 6px;
+    line-height: 1;
+}
+
+.kubun-clear-btn:hover {
+    color: #c53030;
+}
+
+/* Date Picker */
+.date-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.date-input-wrapper input {
+    padding-right: 45px;
+    width: 100%;
+}
+
+.date-picker-btn {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #667eea;
+    transition: all 0.3s;
+    border-radius: 5px;
+    z-index: 10;
+    width: 32px;
+    height: 32px;
+}
+
+.date-picker-btn:hover {
+    color: #5568d3;
+    background: #f0f0f0;
+}
+
+.date-picker-btn:active {
+    background: #e0e0e0;
+}
+
+.date-picker-btn svg {
+    pointer-events: none;
+}
+
+.date-picker {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 5px;
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    min-width: 280px;
+    padding: 15px;
+}
+
+.date-picker-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.date-nav-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.date-nav-btn:hover {
+    background: #5568d3;
+}
+
+.date-picker-month-year {
+    font-weight: 600;
+    color: #667eea;
+    font-size: 16px;
+}
+
+.date-picker-weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.date-picker-weekdays div {
+    text-align: center;
+    font-weight: 600;
+    color: #667eea;
+    font-size: 12px;
+    padding: 5px;
+}
+
+.date-picker-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+
+.date-picker-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.2s;
+    color: #333;
+}
+
+.date-picker-day:hover {
+    background: #f0f0f0;
+}
+
+.date-picker-day.other-month {
+    color: #ccc;
+}
+
+.date-picker-day.today {
+    background: #e0e0e0;
+    font-weight: bold;
+}
+
+.date-picker-day.selected {
+    background: #667eea;
+    color: white;
+    font-weight: bold;
+}
+
+.date-picker-day.selected:hover {
+    background: #5568d3;
+}
+
+.products-table {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+table th {
+    font-weight: 600;
+}
+
+table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5568d3;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-success {
+    background: #48bb78;
+    color: white;
+}
+
+.btn-success:hover {
+    background: #38a169;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(72, 187, 120, 0.4);
+}
+
+.btn-info {
+    background: #4299e1;
+    color: white;
+}
+
+.btn-info:hover {
+    background: #3182ce;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(66, 153, 225, 0.4);
+}
+
+.btn-warning {
+    background: #ed8936;
+    color: white;
+}
+
+.btn-warning:hover {
+    background: #dd6b20;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(237, 137, 54, 0.4);
+}
+
+.btn-secondary {
+    background: #718096;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #4a5568;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(113, 128, 150, 0.4);
+}
+
+.btn-danger {
+    background: #f56565;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-danger:hover {
+    background: #e53e3e;
+}
+
+.summary {
+    background: #f7fafc;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin-left: auto;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-row.total {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #667eea;
+    margin-top: 10px;
+    padding-top: 15px;
+    border-top: 2px solid #eac766;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.hidden {
+    display: none !important;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.invoice-preview {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.invoice-content {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 800px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+    cursor: default;
+}
+
+.invoice-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #667eea;
+}
+
+.invoice-header h2 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.invoice-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+.invoice-customer {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f7fafc;
+    border-radius: 10px;
+}
+
+.invoice-customer h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.invoice-customer p {
+    margin: 8px 0;
+}
+
+.invoice-products {
+    margin-bottom: 30px;
+}
+
+.invoice-products table {
+    width: 100%;
+}
+
+.invoice-summary {
+    background: #f7fafc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.summary-item:last-child {
+    border-bottom: none;
+}
+
+.summary-item.total {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #667eea;
+    margin-top: 10px;
+    padding-top: 15px;
+    border-top: 2px solid #667eea;
+}
+
+.invoice-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #e0e0e0;
+    color: #666;
+}
+
+.invoice-footer p {
+    margin: 5px 0;
+}
+
+#closePreviewBtn {
+    margin-top: 20px;
+    width: 100%;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .invoice-form,
+    .form-actions,
+    header,
+    .btn {
+        display: none;
+    }
+
+    .invoice-preview {
+        position: static;
+        background: white;
+    }
+
+    .invoice-content {
+        box-shadow: none;
+        max-height: none;
+    }
+}
+
+/* Lịch sử hóa đơn */
+.invoice-history {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1001;
+    padding: 20px;
+}
+
+/* Modal lịch sử trên index.html */
+.invoice-history .history-content {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 1400px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Trang allrecord: căn giữa khối lịch sử */
+.history-page {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.history-page .history-content {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 1400px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #667eea;
+}
+
+.history-header h2 {
+    color: #667eea;
+    font-size: 2em;
+    margin: 0;
+}
+
+.history-summary {
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    padding: 25px;
+    color: white;
+}
+
+.summary-card h3 {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.stat-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-label {
+    font-size: 0.9em;
+    opacity: 0.9;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+.stat-item.total-stat {
+    background: rgba(255, 255, 255, 0.2);
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2em;
+}
+
+.history-filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.search-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.date-filter {
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.history-table-container {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+#historyTable {
+    width: 100%;
+}
+
+#historyTable tbody tr {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#historyTable tbody tr:hover {
+    background-color: #f0f0f0;
+}
+
+.no-invoices {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+    font-size: 1.2em;
+}
+
+.btn-view {
+    background: #4299e1;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.btn-view:hover {
+    background: #3182ce;
+}
+
+.btn-delete-history {
+    background: #f56565;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-delete-history:hover {
+    background: #e53e3e;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .summary {
+        max-width: 100%;
+    }
+
+    .history-content {
+        padding: 15px;
+    }
+
+    .history-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .history-header h2 {
+        font-size: 1.5em;
+    }
+
+    .summary-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .history-filters {
+        flex-direction: column;
+    }
+
+    .search-input,
+    .date-filter {
+        width: 100%;
+    }
+}
+
+/* Email Modal */
+.email-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+.email-modal-content {
+    background: white;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.email-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.email-modal-header h2 {
+    color: #667eea;
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #999;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.close-btn:hover {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.email-modal-body {
+    padding: 20px;
+}
+
+.email-modal-body .form-group {
+    margin-bottom: 20px;
+}
+
+.email-modal-body textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    resize: vertical;
+    min-height: 80px;
+}
+
+.email-modal-body textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.email-config-note {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.email-config-note p {
+    margin: 5px 0;
+    color: #856404;
+    font-size: 0.9em;
+}
+
+.email-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 20px;
+    border-top: 2px solid #f0f0f0;
+}
+
+/* Browser Visual Editor CSS Changes */
+
+/* Change 1-2: <v> svg - display: flex, flex-wrap: wrap */
+v svg {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Change 3-4: h1.type-lg - color and background-color */
+h1.type-lg {
+    color: var(--color-black);
+    background-color: rgba(20, 18, 11, 1);
+}
+
+/* Change 5: div.type-base - font-family */
+div.type-base {
+    font-family: "Helvetica Neue";
+}
+
+/* Change 7: svg - color (general rule) */
+svg {
+    color: rgba(189, 153, 153, 1);
+}
+
+/* Change 6: svg.w-[95.37px] - color (more specific, overrides general svg rule) */
+svg.w-\[95\.37px\] {
+    color: rgba(237, 236, 236, 1);
+}
+
+/* Change 8: <T> h1.type-lg - color */
+T h1.type-lg {
+    color: var(--color-blue-50);
+}
+
+/* Change 9: media-time-range.media-control-bar-time-range - color */
+media-time-range.media-control-bar-time-range {
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Change 10-11: button.focus-visible:focus-visible - border-width and border-color */
+button.focus-visible:focus-visible {
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 1);
+}
+
+/* Change 12-13: a.btn - border-color and box-shadow */
+a.btn {
+    border-color: rgba(0, 0, 0, 1);
+    box-shadow: 0px 4px 12px 0px rgba(180, 95, 95, 0.15);
+}
+.footer {
+    margin-top: 10px;
+}
+
+dialog {
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  
+  dialog::backdrop {
+    background: rgba(0,0,0,0.4);
+    z-index: 1000;
+    position: fixed;
+    text-align: center;
+  }
+  
+  h3 {
+    margin-top: 0;
+  }
